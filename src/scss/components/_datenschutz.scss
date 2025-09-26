@@ -1,0 +1,110 @@
+@import '../libs/variables';
+
+.datenschutz {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+
+  &__title {
+    font-size: 2.2rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+    color: $light-black;
+    text-align: center;
+
+    &::before {
+      content: '/';
+      color: $dark-red;
+      margin-right: 0.5rem;
+    }
+    @media screen {
+      @media (min-width: $tablet) {
+        font-size: 2.5rem;
+      }
+      @media (min-width: $desktop) {
+        font-size: 4.5rem;
+      }
+    }
+  }
+
+  &__toc {
+    margin-bottom: 2.5rem;
+    padding: 1rem;
+    background: $gray-100;
+    border: 1px solid $gray-600;
+    border-radius: 0.5rem;
+    box-shadow: $shadow-sm;
+
+    h2 {
+      font-size: 1.2rem;
+      margin-bottom: 0.8rem;
+      color: $light-black;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+
+      li {
+        margin: 0.5rem 0;
+
+        a {
+          text-decoration: none;
+          color: $dark-red;
+          font-weight: 500;
+          transition: color 0.2s ease;
+
+          &:hover {
+            color: $light-black;
+          }
+        }
+      }
+    }
+  }
+
+  &__section {
+    margin-bottom: 3rem;
+
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: $light-black;
+      border-bottom: 2px solid $dark-red;
+      padding-bottom: 0.5rem;
+    }
+
+    p {
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 1rem;
+      color: $light-black;
+    }
+
+    ul {
+      margin: 1rem 0 1.5rem 1.5rem;
+      padding: 0;
+      list-style: disc;
+
+      li {
+        margin-bottom: 0.5rem;
+        line-height: 1.5;
+        color: $light-black;
+      }
+    }
+  }
+
+  &__backtotop {
+    display: inline-block;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: $dark-red;
+    font-weight: 500;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: $light-black;
+    }
+  }
+}

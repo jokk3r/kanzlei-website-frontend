@@ -1,0 +1,43 @@
+{
+  "kanzlei": {
+    "name": "Rechtsanwälte Matt & Partner",
+    "address": "Hauptstr. 44, 14212 Bonn, Deutschland",
+    "phone": "+49 (0)30 43535",
+    "fax": "+49 (0)30 5334535",
+    "email": "mail@boehmmeyerdulheuer.de"
+  },
+  "fields": [
+    "Allgemeines Zivilrecht",
+    "Erbrecht",
+    "Familienrecht",
+    "IT-Recht",
+    "Urheberrecht",
+    "Mietrecht",
+    "Öffentliches Recht",
+    "Strafverteidigung",
+    "Sozialrecht",
+    "Arbeitsrecht",
+    "Wohnungseigentumsrecht",
+    "Verkehrsrecht",
+    "Datenschutzrecht"
+  ],
+  "links": [
+    {
+      "label": "Datenschutzerklärung",
+      "url": "/datenschutz"
+    },
+    {
+      "label": "Impressum",
+      "url": "/impressum"
+    }
+  ],
+  "openingHours": {
+    "weekdays": "Mo – Fr: 09:00 – 18:00 Uhr",
+    "weekend": "Sa & So: nach Vereinbarung"
+  },
+
+  "bottom": {
+    "copyright": "© 2025 Rechtsanwälte Matt & Partner – Alle Rechte vorbehalten",
+    "disclaimer": "Hinweis: Diese Website stellt keine Rechtsberatung dar. Für verbindliche Auskünfte wenden Sie sich bitte direkt an uns."
+  }
+}

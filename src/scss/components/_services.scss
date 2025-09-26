@@ -1,0 +1,123 @@
+@import '../libs/variables';
+.services {
+  padding: 1rem;
+  padding-top: 3rem;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+
+  max-width: 1400px;
+  margin: 0 auto;
+  &__title {
+    font-size: 2rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+    display: flex;
+    &::before {
+      content: '/';
+      color: $dark-red;
+      margin-right: 0.5rem;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 684px;
+  }
+
+  &__item {
+    border-bottom: 1px solid #ccc;
+    overflow: hidden;
+    scroll-margin-top: 400px;
+  }
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    padding: 0.5rem 0;
+  }
+
+  &__left {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  &__minus {
+    color: $dark-red;
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+
+  &__name {
+    font-size: 1.1rem;
+    font-weight: 600;
+  }
+
+  &__right {
+    font-size: 0.9rem;
+    color: #999;
+  }
+
+  &__close {
+    color: $dark-red;
+    font-weight: bold;
+  }
+
+  &__number {
+    font-weight: 500;
+  }
+
+  &__content {
+    overflow: hidden;
+    transition: max-height 0.5s ease, opacity 0.5s ease;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    padding-right: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  // Desktop layout
+  @media (min-width: $desktop) {
+    flex-direction: row;
+    justify-content: space-between;
+
+    padding-top: 8rem;
+
+    &__title {
+      flex: 0 0 30%;
+      font-size: 4.5rem;
+    }
+
+    &__list {
+      flex: 1;
+    }
+    &__content {
+      p {
+        font-size: 1.1rem;
+        padding: 2rem 0;
+      }
+    }
+    &__name {
+      font-size: 35px;
+      font-weight: 500;
+    }
+
+    &__item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    &__header {
+      font-size: 1.5rem;
+    }
+
+    &__number {
+      font-size: 1.2rem;
+    }
+  }
+}

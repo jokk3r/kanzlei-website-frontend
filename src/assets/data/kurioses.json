@@ -1,0 +1,66 @@
+{
+  "title": "Kurioses aus der Rechtsprechung und Gesetzgebung",
+  "sections": [
+    {
+      "title": "Auszüge aus Gerichtsprotokollen",
+      "description": "Kuriose und missverständliche Formulierungen aus echten Protokollen:",
+      "items": [
+        "Die Zeugin hat entbunden und kann erneut geladen werden.",
+        "Der Dolmetscher wurde entlassen und liquidiert."
+      ]
+    },
+    {
+      "title": "Gesetzliche Regelungen",
+      "description": "Seltsame oder amüsante Paragraphen aus dem BGB:",
+      "laws": [
+        {
+          "name": "Das verrückt gewordene Grenzzeichen",
+          "paragraph": "§ 919 BGB – Grenzabmarkung",
+          "clauses": [
+            "(1) Der Eigentümer eines Grundstücks kann von dem Eigentümer eines Nachbargrundstücks verlangen, dass dieser zur Errichtung fester Grenzzeichen und, wenn ein Grenzzeichen verrückt oder unkenntlich geworden ist, zur Wiederherstellung mitwirkt."
+          ]
+        },
+        {
+          "name": "Der Grenzbaum",
+          "paragraph": "§ 923 BGB",
+          "clauses": [
+            "(1) Steht auf der Grenze ein Baum, so gebühren die Früchte und, wenn der Baum gefällt wird, auch der Baum den Nachbarn zu gleichen Teilen.",
+            "(2) 1 Jeder der Nachbarn kann die Beseitigung des Baumes verlangen. 2 Die Kosten der Beseitigung fallen den Nachbarn zu gleichen Teilen zur Last. 3 Der Nachbar, der die Beseitigung verlangt, hat jedoch die Kosten allein zu tragen, wenn der andere auf sein Recht an dem Baume verzichtet; er erwirbt in diesem Falle mit der Trennung das Alleineigentum. 4 Der Anspruch auf die Beseitigung ist ausgeschlossen, wenn der Baum als Grenzzeichen dient und den Umständen nach nicht durch ein anderes zweckmäßiges Grenzzeichen ersetzt werden kann.",
+            "(3) Diese Vorschriften gelten auch für einen auf der Grenze stehenden Strauch."
+          ]
+        },
+        {
+          "name": "Das frühere Kranzgeld",
+          "paragraph": "§ 1300 BGB a.F. (bis 1998)",
+          "clauses": [
+            "(1) Hat eine unbescholtene Verlobte ihrem Verlobten die Beiwohnung gestattet, so kann sie, wenn die Voraussetzungen des § 1298 oder des § 1299 vorliegen, auch wegen des Schadens, der nicht Vermögensschaden ist, eine billige Entschädigung in Geld verlangen.",
+            "(2) Der Anspruch ist nicht übertragbar und geht nicht auf die Erben über, es sei denn, dass er durch Vertrag anerkannt oder dass er rechtshängig geworden ist."
+          ],
+          "rechtsprechung": [
+            {
+              "jahr": 1966,
+              "gericht": "OLG Bamberg",
+              "urteil": "Bereits einmaliger vorheriger Geschlechtsverkehr schloss den Anspruch aus."
+            },
+            {
+              "jahr": 1967,
+              "gericht": "AG Düsseldorf",
+              "urteil": "Keine Zahlung an eine „reife“ berufstätige Frau durch ihren jüngeren italienischen Verlobten."
+            },
+            {
+              "jahr": 1968,
+              "gericht": "OLG Köln",
+              "urteil": "Anspruch noch erfolgreich durchgesetzt."
+            },
+            {
+              "jahr": 1972,
+              "gericht": "Hanseatisches OLG",
+              "urteil": "Anspruch wegen Verfassungswidrigkeit abgewiesen."
+            }
+          ],
+          "anmerkung": "Trotz der ablehnenden Urteile dauerte es bis 1998, bis das Gesetz gestrichen wurde."
+        }
+      ]
+    }
+  ]
+}

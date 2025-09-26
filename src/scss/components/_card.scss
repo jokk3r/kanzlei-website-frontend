@@ -1,0 +1,29 @@
+@import '../libs/variables';
+
+.card {
+  background-color: $gray-100;
+  color: $light-black;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: $shadow-md;
+  padding: 1.5rem;
+  transition: box-shadow 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  }
+
+  &__header {
+    margin-bottom: 1rem;
+  }
+
+  &__title {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+
+  &__description {
+    font-size: 0.875rem;
+    color: #666;
+  }
+}

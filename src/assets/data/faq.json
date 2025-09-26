@@ -1,0 +1,30 @@
+[
+  {
+    "question": "Wieviel kostet eine Beratung?",
+    "answer": "Die Kosten für eine Erstberatung eines Verbrauchers sind nach dem RVG auf einen Betrag von bis zu 190,00 € zuzüglich Mehrwertsteuer, bei mehrfacher Beratung auf bis zu 250,00 € zuzüglich Mehrwertsteuer (jeweils gegebenenfalls zuzüglich etwaiger Auslagen) begrenzt. Solange nur eine Beratung erfolgt, kann dann eine höhere Vergütung nur nach vorherigem Abschluss einer Honorarvereinbarung verlangt werden."
+  },
+  {
+    "question": "Wann muss ich einen Vorschuss zahlen?",
+    "answer": "Für die anwaltliche Tätigkeit ist regelmäßig, soweit keine anderweitige Kostendeckung besteht (z.B. Rechtsschutzversicherung, Mieterverein, Gewerkschaft), ein angemessener Gebührenvorschuss erforderlich. Dieser orientiert sich an der anfallenden Gebührenhöhe."
+  },
+  {
+    "question": "Wie erfolgt eine Abrechnung bei einer Rechtsschutzversicherung?",
+    "answer": "Soweit Rechtsschutzdeckung besteht oder beschafft werden kann, erfolgt eine Abrechnung soweit möglich durch uns direkt bei Ihrer Versicherung. Gewerkschaftlicher Rechtsschutz oder durch sonstige Organisationen mit Kostenübernahme für anwaltliche Tätigkeit setzt eine vorherige Kontaktaufnahme und Erteilung einer Deckungszusage der betroffenen Gewerkschaft für einen konkret zu benennenden Rechtsanwalt voraus."
+  },
+  {
+    "question": "Wann zahlt meine Rechtsschutzversicherung?",
+    "answer": "Leider können wir diese Frage nicht vorab beantworten, da sich dies nach ihrem jeweiligen Vertrag mit der Rechtsschutzversicherung richtet. Vor der Mandatserteilung können wir zudem aus Gründen des Datenschutzes keine Vorabanfrage durchführen. Sie können dies aber selbst telefonisch beim Versicherer erfragen."
+  },
+  {
+    "question": "Wer hilft mir, wenn ich mir keinen Rechtsanwalt leisten kann?",
+    "answer": "Vorgerichtlich kann Beratungshilfe gegen die gesetzliche Gebühr von 15,00 € in Anspruch genommen werden, soweit die einkommens- und vermögensbezogenen Voraussetzungen hierfür vorliegen und keine Rechtsschutzkostendeckung besteht. Ob diese Grenze erfüllt wird, kann unverbindlich mit einem Prozesskostenhilferechner überprüft werden."
+  },
+  {
+    "question": "Wie bekomme ich Beratungshilfe?",
+    "answer": "Regelmäßig soll hierfür beim für den eigenen Wohnsitz zuständigen Amtsgericht ein Beratungshilfe-Berechtigungsschein eingeholt werden. Hierzu muss ein Antrag gestellt und entsprechende Nachweise erbracht werden. In Berlin kann Beratungshilfe auch postalisch beantragt werden."
+  },
+  {
+    "question": "Wie kann ich einen Prozess finanzieren?",
+    "answer": "Über Prozesskostenhilfe kann eine Kostendeckung bei hinreichender Erfolgsaussicht gewährt werden. Diese deckt nur die Kosten des eigenen Rechtsanwalts, nicht aber die Kosten eines gegnerischen Anwalts."
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "title": "Kontakten",
+  "sections": [
+    {
+      "heading": "Adresse",
+      "content": [
+        "<strong>Rechtsanwälte Matt & Partner</strong><br/>Hauptstraße 44<br/>10997 Berlin-Kreuzberg, Deutschland",
+        "Telefon: +49 (0)30 43535<br/>E-Mail: info@lawfirm.com"
+      ]
+    },
+    {
+      "heading": "Anfahrt",
+      "content": [
+        "<strong>ÖPNV:</strong> U1/U8 Kottbusser Tor (7 Min. zu Fuß), Bus M29 – Haltestelle <em>Skalitzer Str./Oranienstr.</em>",
+        "<strong>Auto:</strong> Parkhaus <em>Park One Skalitzer</em> (300 m). Bitte beachten Sie die Umweltzone.",
+        "<strong>Barrierefrei:</strong> ebenerdiger Eingang, Aufzug vorhanden."
+      ]
+    },
+    {
+      "heading": "Zeit",
+      "content": [
+        "Mo–Fr: 09:00–18:00<br/>Sa: nach Vereinbarung<br/>Notfallkontakte: 24/7 per E-Mail"
+      ]
+    }
+  ],
+  "map": {
+    "lat": 52.4995,
+    "lng": 13.4179,
+    "zoom": 15,
+    "markerLabel": "Kanzlei – Hauptstraße 44"
+  }
+}

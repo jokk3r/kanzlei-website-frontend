@@ -1,0 +1,149 @@
+@import '../libs/variables';
+
+.kurioses {
+  padding: 1rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  font-family: sans-serif;
+
+  &__title {
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+    position: relative;
+
+    &::before {
+      content: '/';
+      color: $dark-red;
+      margin-right: 0.5rem;
+    }
+  }
+  &__description {
+    margin-bottom: 5px;
+  }
+
+  &__content {
+    max-width: 700px;
+  }
+  &__list,
+  &__laws {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 10px;
+  }
+
+  &__quote,
+  &__law {
+    background: $gray-100;
+    border-radius: 10px;
+    overflow: hidden;
+    border-left: 5px solid $gray-600;
+    box-shadow: $shadow-sm;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: $shadow-md;
+    }
+
+    &--open {
+      border-left-color: $dark-red;
+      background: $primary-color;
+    }
+  }
+
+  &__law-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 1.5rem;
+    cursor: pointer;
+    font-weight: 600;
+    color: $light-black;
+    font-size: 1.1rem;
+    background: $gray-100;
+    transition: background-color 0.3s ease;
+
+    .kurioses__law--open & {
+      background: $primary-color;
+    }
+  }
+
+  &__toggle {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: $dark-red;
+    transition: transform 0.6s ease;
+
+    .kurioses__law--open & {
+      color: $dark-red;
+      transform: rotate(180deg);
+    }
+  }
+
+  &__law-body {
+    padding: 0 1.5rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: $light-black;
+    background: $primary-color;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.6s ease, opacity 0.6s ease;
+  }
+
+  &__law--open .kurioses__law-body {
+    padding: 1.2rem 1.5rem;
+    opacity: 1;
+    max-height: 2000px;
+  }
+
+  &__clauses {
+    margin: 0.5rem 0 1rem 1.2rem;
+    list-style: disc;
+  }
+
+  &__rechtsprechung {
+    margin-top: 1rem;
+
+    h4 {
+      font-weight: 600;
+      margin-bottom: 0.3rem;
+      color: $dark-red;
+    }
+
+    ul {
+      list-style: square;
+      padding-left: 1.5rem;
+      color: $light-black;
+    }
+  }
+
+  &__anmerkung {
+    margin-top: 1rem;
+    font-style: italic;
+    color: $dark-red;
+  }
+
+  @media (min-width: $desktop) {
+    display: flex;
+    justify-content: space-between;
+    gap: 3rem;
+    padding-top: 4rem;
+
+    &__title {
+      font-size: 4rem;
+    }
+
+    &__law-header {
+      font-size: 1.4rem;
+      padding: 2rem 2rem;
+    }
+
+    &__law-body {
+      font-size: 1.05rem;
+    }
+  }
+}

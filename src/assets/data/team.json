@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Mat",
+    "role": "Fachanwält für Arbeitsrecht",
+    "photo": "beispielPhoto.jpg",
+    "description": "Rechtsanwalt Mat berät und vertritt Mandanten seit vielen Jahren kompetent in zivilrechtlichen Angelegenheiten, insbesondere im allgemeinen Zivilrecht, Mietrecht und Wohnungseigentumsrecht. Sein besonderes Augenmerk liegt auf praxisnahen, verständlichen Lösungen, die den individuellen Bedürfnissen der Mandanten gerecht werden. Darüber hinaus verfügt er über fundierte Erfahrung im Öffentlichen Recht und setzt sich engagiert für die Wahrung der Rechte seiner Mandanten gegenüber Behörden und Institutionen ein.",
+    "areas": ["Arbeitsrecht", "Sozialrecht", "Allgemeines Zivilrecht"],
+    "diplomas": ["diplom1.jpg", "diplom2.jpg"],
+    "memberships": [
+      "Republikanischer Anwaltsverein",
+      "Strafverteidiger-Vereinigung",
+      "Zusammenwirken im Familienkonflikt e.V.",
+      "Berliner Anwaltsverein",
+      "Deutscher Anwaltsverein"
+    ]
+  },
+  {
+    "name": "Rob",
+    "role": "Rechtsanwalt",
+    "photo": "beispielPhoto1.jpg",
+    "description": "Rechtsanwalt Rob ist spezialisiert auf die Vertretung von Arbeitnehmern und arbeitnehmerähnlichen Personen im Arbeitsrecht sowie auf rechtliche Fragen im Bereich IT- und Urheberrecht. Er berät Mandanten umfassend zu Datenschutz und DSGVO-Compliance und vertritt sie engagiert in datenschutzrechtlichen Konflikten. Zudem verfügt er über langjährige Erfahrung in der Strafverteidigung, bei der er mit strategischem Weitblick und hoher Einsatzbereitschaft die Interessen seiner Mandanten schützt.",
+    "areas": ["Arbeitsrecht", "IT-Recht", "Urheberrecht", "Datenschutzrecht", "Strafrecht"],
+    "diplomas": ["diplom3.jpg"],
+    "memberships": [
+      "Republikanischer Anwaltsverein",
+      "Strafverteidiger-Vereinigung",
+      "Deutscher Anwaltsverein"
+    ]
+  },
+  {
+    "name": "Hel",
+    "role": "Rechtsanwalt und Notar a. D.",
+    "photo": "beispielPhoto2.jpg",
+    "description": "Rechtsanwalt und Notar Helm bietet fundierte Beratung im Erb- und Familienrecht, unterstützt bei der Gestaltung von Testamenten, Ehe- und Scheidungsfolgenvereinbarungen sowie der Klärung komplexer erbrechtlicher Fragen. Im Sozialrecht setzt er sich für die Ansprüche seiner Mandanten gegenüber Sozialversicherungsträgern ein. Im Verkehrsrecht vertritt er Mandanten sowohl bei Schadensersatzforderungen als auch in Bußgeld- und Führerscheinangelegenheiten. Als Notar ist er zudem ein verlässlicher Ansprechpartner für Beurkundungen und Vertragsgestaltungen.",
+    "areas": ["Erbrecht", "Familienrecht", "Sozialrecht", "Verkehrsrecht", "Notariat"],
+    "diplomas": ["diplom4.jpg"],
+    "memberships": [
+      "Republikanischer Anwaltsverein",
+      "Strafverteidiger-Vereinigung",
+      "Deutscher Anwaltsverein",
+      "Berliner Anwaltsverein"
+    ]
+  }
+]

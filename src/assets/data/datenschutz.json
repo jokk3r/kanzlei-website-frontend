@@ -1,0 +1,78 @@
+{
+  "title": "Datenschutzerklärung",
+  "sections": [
+    {
+      "heading": "1. Name und Kontaktdaten des Verantwortlichen",
+      "content": [
+        "Diese Datenschutzhinweise gelten für die Datenverarbeitung durch:",
+        "**Rechtsanwälte Matt und blabla**<br/>Hauptstraße 44<br/>14212 Bonn, Deutschland<br/>Telefon: +49 (0)30 43535<br/>Fax: +49 (0)30 5334535"
+      ]
+    },
+    {
+      "heading": "2. Erhebung und Speicherung personenbezogener Daten",
+      "content": [
+        "Beim Aufrufen unserer Website werden automatisch Informationen durch den Browser an unseren Server gesendet. Diese werden in Logfiles gespeichert:",
+        {
+          "list": [
+            "IP-Adresse des anfragenden Rechners",
+            "Datum und Uhrzeit des Zugriffs",
+            "Name und URL der abgerufenen Datei",
+            "Referrer-URL",
+            "Browser, Betriebssystem, Access-Provider"
+          ]
+        },
+        "Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 S. 1 lit. f DSGVO zum Zweck: reibungsloser Verbindungsaufbau, Systemsicherheit, Abwehr von Angriffen (z. B. DDOS)."
+      ]
+    },
+    {
+      "heading": "3. Weitergabe von Daten",
+      "content": [
+        "Eine Weitergabe Ihrer persönlichen Daten an Dritte erfolgt nur in folgenden Fällen:",
+        {
+          "list": [
+            "Mit Ihrer ausdrücklichen Einwilligung (Art. 6 Abs. 1 lit. a DSGVO)",
+            "Zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen",
+            "Aufgrund gesetzlicher Verpflichtung (Art. 6 Abs. 1 lit. c DSGVO)",
+            "Für die Abwicklung von Vertragsverhältnissen (Art. 6 Abs. 1 lit. b DSGVO)"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "4. Betroffenenrechte",
+      "content": [
+        "Sie haben das Recht gemäß DSGVO auf:",
+        {
+          "list": [
+            "Auskunft (Art. 15 DSGVO)",
+            "Berichtigung (Art. 16 DSGVO)",
+            "Löschung (Art. 17 DSGVO)",
+            "Einschränkung der Verarbeitung (Art. 18 DSGVO)",
+            "Datenübertragbarkeit (Art. 20 DSGVO)",
+            "Widerruf einer Einwilligung (Art. 7 Abs. 3 DSGVO)",
+            "Beschwerde bei einer Aufsichtsbehörde (Art. 77 DSGVO)"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "5. Widerspruchsrecht",
+      "content": [
+        "Sie können jederzeit Widerspruch gegen die Verarbeitung gemäß Art. 21 DSGVO einlegen, insbesondere gegen Direktwerbung. Bitte wenden Sie sich dazu an:",
+        "[mail@boehmmeyerdulheuer.de](mailto:mail@boehmmeyerdulheuer.de)"
+      ]
+    },
+    {
+      "heading": "6. Datensicherheit",
+      "content": [
+        "Wir nutzen technische und organisatorische Maßnahmen, um Ihre Daten gegen Manipulation, Verlust oder unbefugten Zugriff zu schützen."
+      ]
+    },
+    {
+      "heading": "7. Aktualität",
+      "content": [
+        "Diese Datenschutzerklärung ist aktuell gültig (Stand: Juni 2018). Änderungen durch neue gesetzliche Vorgaben oder technische Entwicklungen bleiben vorbehalten."
+      ]
+    }
+  ]
+}

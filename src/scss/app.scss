@@ -1,0 +1,44 @@
+@import 'libs/variables';
+@import 'libs/mixins';
+@import 'libs/normalize';
+@import 'libs/globals';
+
+@import 'layout/header';
+
+@import 'components/all';
+
+body {
+  background-color: $primary-color;
+  font-family: 'Inter', sans-serif;
+}
+
+.wrapper {
+  margin-top: 57px;
+  width: 90vw;
+  margin: 0 auto;
+  min-height: 600px;
+  /*  @include respond(tablet) {
+    width: 80vw;
+    min-height: 800px;
+  }
+
+  @include respond(desktop) {
+    width: 78vw;
+    max-width: 1300px;
+  } */
+}
+
+@media (min-width: $tablet) {
+  .wrapper {
+    width: 80vw;
+    min-height: 800px;
+  }
+}
+
+@media (min-width: $desktop) {
+  .wrapper {
+    width: 78vw;
+    min-height: 800px;
+    max-width: 1300px;
+  }
+}
